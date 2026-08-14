@@ -1,0 +1,39 @@
+.ProductCarouse-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid rgb(212, 111, 10);
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff8725, #ffd93d);
+}
+.ProductCarouse-container img{
+    width: 80;
+    height: 80;
+}
+
+.ProductCarousel-Name{
+    font-family: 'noto sans' !important;
+}
+
+.ProductCarousel-Price{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.Price-before{
+    font-size: 20px;
+    color: #434343;
+    font-family: 'galada';
+    text-decoration: line-through;
+    text-decoration-color: red;
+    text-decoration-style: solid;
+    text-decoration-thickness: 1px;
+}
+.Price-after{
+    font-size: 35px;
+    font-family: 'Galada';
+}

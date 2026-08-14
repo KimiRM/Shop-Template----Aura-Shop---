@@ -1,8 +1,10 @@
 import Layout from './Layout/Layout.js'
 import Contact from './Contact/Contact.js';
 import AboutUs from './About us/aboutUs.js';
-import {BrowserRouter,Route,Routes} from 'react-router-dom'
+import {BrowserRouter,Route,Routes,Navigate} from 'react-router-dom'
 import './App.css';
+import Home from './Home/Home.js';
+import Test from './test/test.js';
 
 function App() {
   return (
@@ -10,16 +12,12 @@ function App() {
       <BrowserRouter>
       <Layout>
         <Routes>
-          <Route exact path='/Home' element={'Home'}>
-
-          </Route>
-          <Route exact path='/about' element={<AboutUs />}>
-
-          </Route>
           
-          <Route exact path='/contact' element={<Contact />}>
-
-          </Route>
+          <Route path="/" element={<Navigate to="/Home" />} />
+          <Route exact path='/Home' element={<Home />}/>
+          <Route exact path='/about' element={<AboutUs />}/>
+          <Route exact path='/contact' element={<Contact />}/>
+          <Route exact path='/test' element={<Test />} />
 
         </Routes>
         </Layout>

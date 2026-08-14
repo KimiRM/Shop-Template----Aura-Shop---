@@ -26,13 +26,16 @@ const NavBar = () => {
           <div className="DropDown-container">
             <ul className="DropDown-list">
               <li>
-                <Button className={"DropDown-btn"} children={"T-shirt"}></Button>
+                <Button className={"DropDown-btn"} children={"Sacred Light & Flame"}></Button>
               </li>
               <li>
-                <Button className={"DropDown-btn"} children={"Dress"}></Button>
+                <Button className={"DropDown-btn"} children={"Dream Weaving & Protection"}></Button>
               </li>
               <li>
-                <Button className={"DropDown-btn"} children={"Pants"}></Button>
+                <Button className={"DropDown-btn"} children={"Meditation & Mindfulness Tools"}></Button>
+              </li>
+              <li>
+                <Button className={"DropDown-btn"} children={"Crystal Essence & Body Adornments"}></Button>
               </li>
             </ul>
           </div>

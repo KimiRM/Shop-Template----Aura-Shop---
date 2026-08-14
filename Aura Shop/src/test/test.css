@@ -1,0 +1,60 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 12px solid rgb(255, 105, 130);
+    background-color: rgb(255, 227, 232);
+    border-radius: 20px;
+    width: 800px;
+    height: 400px;
+    overflow: hidden;
+}
+
+.product{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: orange;
+    border: 5px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    width: 150px;
+    height: 150px;
+}
+.product span{
+    color: white;
+    font-size: larger;
+    font-family: 'Raleway';
+}
+
+
+.product.entering{
+    animation: slideUpAppear 0.5s ease-in;
+}
+
+.product.leaving{
+    animation: slideUpVanish 0.5s ease-out;
+}
+
+@keyframes slideUpVanish{
+    from{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to{
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
+@keyframes slideUpAppear{
+    from{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

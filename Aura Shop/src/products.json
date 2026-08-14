@@ -1,0 +1,231 @@
+{
+    "categories": ["SacredLightFlame","DreamWeavingProtection","MeditationMindfulnessTools","CrystalEssenceBodyAdornments"],
+    "products": [
+        {
+            "id": "SLF-1",
+            "name": "Chakra Balance 7-Wick Candle",
+            "price": 50,
+            "description": "A large pillar candle with seven colored wicks, each representing a chakra. Designed to burn evenly to align your energy centers during meditation.",
+            "category": "SacredLightFlame",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 15
+            }
+        },
+        {
+            "id": "SLF-2",
+            "name": "Moon Phase Intention Candle",
+            "price": 60,
+            "description": "A hand-poured soy wax candle etched with the phases of the moon. Ideal for manifesting during New Moons and releasing during Full Moons.",
+            "category": "SacredLightFlame",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 20
+            }
+        },
+        {
+            "id": "SLF-3",
+            "name": "Smudge & Shine Lavender Tin",
+            "price": 70,
+            "description": "A portable travel tin containing a lavender-scented candle topped with dried sage leaves. Perfect for cleansing your aura on the go.",
+            "category": "SacredLightFlame",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "SLF-4",
+            "name": "The 'Stillness' Black Obsidian Candle",
+            "price": 60,
+            "description": "A dark, matte-black candle infused with crushed obsidian powder. Used for grounding and absorbing negative energy before sleep.",
+            "category": "SacredLightFlame",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "SLF-5",
+            "name": "Solar Plexus Empowerment Jar",
+            "price": 50,
+            "description": "A bright yellow candle in a glass jar, embedded with citrine crystals and calendula petals. Designed to boost confidence and personal willpower.",
+            "category": "SacredLightFlame",
+            "available": true,
+            "discount": null
+        },
+
+
+        {
+            "id": "DWP-1",
+            "name": "The 'Nocturne' Willow Dream Catcher",
+            "price": 50,
+            "description": "A large, hand-woven dream catcher featuring a willow wood frame, adorned with black obsidian beads and dark peacock feathers. Designed to trap nightmares and heavy energies.",
+            "category": "DreamWeavingProtection",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 15
+            }
+        },
+        {
+            "id": "DWP-2",
+            "name": "Mini Traveler's Dream Catcher",
+            "price": 60,
+            "description": "A compact 3-inch dream catcher made of rose gold wire and synthetic silk, meant to be hung from your rearview mirror or bedpost while traveling to protect your sleep in new places.",
+            "category": "DreamWeavingProtection",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 20
+            }
+        },
+        {
+            "id": "DWP-3",
+            "name": "Boho Rainbow Dream Catcher",
+            "price": 70,
+            "description": "A colorful, semi-circular dream catcher woven with pastel threads, featuring wooden beads and fluffy pom-poms. It catches positive dreams and adds a cheerful aesthetic to any room.",
+            "category": "DreamWeavingProtection",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "DWP-4",
+            "name": "Sacred Geometry Dream Web",
+            "price": 60,
+            "description": "A minimalist dream catcher featuring a metallic 'Flower of Life' center instead of traditional webbing, hung with clear quartz drops to amplify lucid dreaming.",
+            "category": "DreamWeavingProtection",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "DWP-5",
+            "name": "Protection Charm Hanger",
+            "price": 50,
+            "description": "A dream catcher alternative. A macrame hanging with a central evil eye amulet, surrounded by dried rosemary and small brass bells to ward off spiritual intruders.",
+            "category": "DreamWeavingProtection",
+            "available": true,
+            "discount": null
+        },
+
+
+        {
+            "id": "MMT-1",
+            "name": "Himalayan Salt Meditation Bowl",
+            "price": 50,
+            "description": "A hand-carved bowl made of pink Himalayan salt. When struck, it produces a soft, resonant tone that clears mental fog and cleanses the room's aura.",
+            "category": "MeditationMindfulnessTools",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 15
+            }
+        },
+        {
+            "id": "MMT-2",
+            "name": "Forest Moss Meditation Cushion (Zafu)",
+            "price": 60,
+            "description": "A buckwheat-filled cushion covered in deep green, moss-like velvet, providing ergonomic support to keep your spine straight during long sits.",
+            "category": "MeditationMindfulnessTools",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 20
+            }
+        },
+        {
+            "id": "MMT-3",
+            "name": "Sandalwood Bead Mala (108 beads)",
+            "price": 70,
+            "description": "A classic meditation necklace made from natural sandalwood. Used for counting mantras; the wood’s earthy scent naturally deepens the breath.",
+            "category": "MeditationMindfulnessTools",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "MMT-4",
+            "name": "Aura Mist Spray (Clear Quartz Infused)",
+            "price": 60,
+            "description": "A fine mist spray bottle containing moon water, lavender, and small chips of clear quartz. Used to spritz your meditation space to reset the vibrational frequency.",
+            "category": "MeditationMindfulnessTools",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "MMT-5",
+            "name": "Tibetan Singing Bowl Set (with Padded Mallet)",
+            "price": 50,
+            "description": "A brass singing bowl engraved with the Om mantra. Comes with a suede mallet; used to produce healing frequencies that align the left and right brain hemispheres.",
+            "category": "MeditationMindfulnessTools",
+            "available": true,
+            "discount": null
+        },
+
+
+        {
+            "id": "CEBA-1",
+            "name": "Amethyst 'Third Eye' Pendant Necklace",
+            "price": 50,
+            "description": "A raw, uncut amethyst crystal wrapped in sterling silver wire on a black cord. Worn to enhance intuition and spiritual awareness.",
+            "category": "CrystalEssenceBodyAdornments",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 15
+            }
+        },
+        {
+            "id": "CEBA-2",
+            "name": "Aura Cleansing Body Oil",
+            "price": 60,
+            "description": "A rollerball blend of jojoba oil, rose quartz, and essential oils (frankincense & patchouli). Applied to the wrists and temples to seal your aura before leaving the house.",
+            "category": "CrystalEssenceBodyAdornments",
+            "available": true,
+            "discount": {
+                "type": "percent", 
+                "start_at": "2026-08-15",
+                "expire_at": "2026-09-01",
+                "amount": 20
+            }
+        },
+        {
+            "id": "CEBA-3",
+            "name": "Citrine Wealth Bracelet",
+            "price": 70,
+            "description": "A stretchy bracelet made of faceted citrine beads interspersed with pyrite nuggets. Worn to attract abundance and prosperity into the wearer’s life.",
+            "category": "CrystalEssenceBodyAdornments",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "CEBA-4",
+            "name": "Selenite Crystal Wand",
+            "price": 60,
+            "description": "A polished, white selenite stick. Used for 'combing' the aura to remove static energy and blockages without physical touch.",
+            "category": "CrystalEssenceBodyAdornments",
+            "available": true,
+            "discount": null
+        },
+        {
+            "id": "CEBA-5",
+            "name": "Labradorite Pocket Stone",
+            "price": 50,
+            "description": "A smooth, polished palm stone that flashes with blue and green iridescence. Carried in the pocket to shield against psychic attacks and to remind the user of their magical potential.",
+            "category": "CrystalEssenceBodyAdornments",
+            "available": true,
+            "discount": null
+        }
+    ]
+}
