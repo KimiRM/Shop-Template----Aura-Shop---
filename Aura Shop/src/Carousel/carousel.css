@@ -1,0 +1,136 @@
+.Carousel-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    height: 150px;
+}
+
+.Carsoul-ProductContainer{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 10px;
+    gap: 5px;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    position: absolute;
+    opacity: 0;
+    width: 200px;
+    overflow: hidden;
+}
+
+.type1 .Carsoul-ProductContainer{
+    left: -150px;
+    animation: slideCycle 10s infinite;
+}
+
+.type2 .Carsoul-ProductContainer{
+    animation: slideCycleReverse 10s infinite;
+}
+
+.Carsoul-ProductContainer:hover .Carousle-View{
+    display: block;
+    transition: 0.3s linear;
+}
+
+.Carsoul-ProductName{
+    font-family: 'baumans';
+    font-size: 15px;
+}
+
+.Carousel-ProductImg{
+    width: 100px;
+    height: 100px;
+}
+
+@keyframes slideCycle {
+    0% {
+        left: -150px;
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    10% {
+        left: 20px;
+        opacity: 1;
+        transform: scale(1);
+    }
+    25% {
+        left: calc(20px + 140px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    40% {
+        left: calc(20px + 280px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    55% {
+        left: calc(20px + 420px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    70% {
+        left: calc(20px + 560px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    85% {
+        left: calc(20px + 700px);
+        opacity: 0.8;
+        transform: scale(0.95);
+    }
+    100% {
+        left: calc(20px + 840px);
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+
+@keyframes slideCycleReverse {
+    0% {
+        right: -150px;  /* Use right instead of left */
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    10% {
+        right: 20px;
+        opacity: 1;
+        transform: scale(1);
+    }
+    25% {
+        right: calc(20px + 230px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    40% {
+        right: calc(20px + 440px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    55% {
+        right: calc(20px + 650px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    70% {
+        right: calc(20px + 860px);
+        opacity: 1;
+        transform: scale(1);
+    }
+    85% {
+        right: calc(20px + 1070px);
+        opacity: 0.8;
+        transform: scale(0.95);
+    }
+    100% {
+        right: calc(20px + 1280px);
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}

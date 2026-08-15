@@ -2,7 +2,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 10px;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
@@ -44,22 +44,24 @@
 }
 
 .AboutUs p{
-    width: 700px;
+    width: 900px;
+    line-height: 30px;
     color: #fff;
 }
 
 .AboutUs-header{
     border-bottom: 1px solid #888;
-    width: 600px;
+    width: 900px;
 }
 
 .AboutUs-header h2{
-    font-family: 'Elms sans';
+    font-family: 'lexend zetta';
+    text-transform: uppercase;
     font-weight: 800;
     color: #fff;
 }
 
 .AboutUs-Text{
     padding: 20px;
-    font-family: 'Elms sans';
+    font-family: 'Noto sans';
 }

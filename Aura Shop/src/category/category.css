@@ -1,0 +1,114 @@
+.Categories-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 0px 10px;
+    /* background: linear-gradient(135deg, #ff8725, #ffd93d); */
+    /* background-color: white; */
+    border: 1px solid white;
+    border-top: none;
+    border-bottom: none;
+    border-radius: 20px;
+    gap: 30px;
+}
+
+.Category{
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.type1 .Category-About{
+    flex-direction: row;
+}
+
+.type2 .Category-About{
+    flex-direction: row-reverse;
+}
+
+.Category-About{
+    display: flex;
+    width: 95%;
+    gap: 50px;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    justify-content: space-between;
+    height: 250px;
+}
+
+.CategoryName{
+    font-family: 'lexend zetta';
+    font-size: 23px;
+    font-weight: 900;
+    text-align: center;
+    color: #363636;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+
+.type1 .Category-Img{
+    width: 400px;
+    height: 100%;
+    border-radius: 20px 0px 0px 20px;
+}
+
+.type2 .Category-Img{
+    width: 400px;
+    height: 100%;
+    border-radius: 0px 20px 20px 0px;
+}
+
+p{
+    width: 350px;
+    line-height: 25px;
+    text-align: center;
+}
+
+/* .type2 .Category-About p{
+    text-align: right;
+} */
+
+.type1 .Category-description{
+    border-radius: 0px 20px 20px 0px;
+    padding: 0px 20px;
+}
+
+.type2 .Category-description{
+    border-radius: 20px 0px 0px 20px;
+    padding: 0px 20px;
+}
+
+.Category-description{
+    height: 100%;
+    background-color: rgb(26, 26, 26);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Category-description p{
+    color: rgb(184, 184, 184);
+    font-family: 'baumans';
+    font-size: 20px;
+}
+
+.Category-Carousel-container{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    background: linear-gradient(135deg, #ff8725, #ffd93d);
+    border-radius: 20px;
+    padding: 10px;
+}

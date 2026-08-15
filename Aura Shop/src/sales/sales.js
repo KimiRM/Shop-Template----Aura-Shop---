@@ -1,6 +1,6 @@
 import React, {useEffect, useRef, useState } from "react";
 import './sales.css'
-import ProductCarousel from "../Product Carousel/ProductCarousel";
+import SalesProductTab from "../SalesProductTab/SalesProductTab";
 import productsData from '../products.json';
 
 const Sales = () => {
@@ -101,18 +101,18 @@ const Sales = () => {
 
             <div className="Sales-ProductsWrapper" id="Sales-ProductsWrapper1">
                 <div className={`product-slide-up ${slideState.p1}`}>
-                    <ProductCarousel productPrice={p1.price} productName={p1.name} productDiscount={p1.discount}/> 
+                    <SalesProductTab productPrice={p1.price} productName={p1.name} productDiscount={p1.discount} productId={p1.id}/> 
                 </div>
 
             </div>
             <div className="Sales-ProductsWrapper" id="Sales-ProductsWrapper2">
                 <div className={`product-slide-down ${slideState.p2}`}>
-                    <ProductCarousel productPrice={p2.price} productName={p2.name} productDiscount={p2.discount}/> 
+                    <SalesProductTab productPrice={p2.price} productName={p2.name} productDiscount={p2.discount} productId={p2.id}/> 
                 </div>
             </div>
             <div className="Sales-ProductsWrapper" id="Sales-ProductsWrapper3">
                 <div className={`product-slide-up ${slideState.p3}`}>
-                    <ProductCarousel productPrice={p3.price} productName={p3.name} productDiscount={p3.discount}/> 
+                    <SalesProductTab productPrice={p3.price} productName={p3.name} productDiscount={p3.discount} productId={p3.id}/> 
                 </div>
             </div>
         </div>

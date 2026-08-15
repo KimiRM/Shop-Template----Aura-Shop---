@@ -4,28 +4,22 @@ import './test.css'
 const Test = () => {
     const textArray = ['This is Test','Hello again','Welcome back']
     const [idx , setIdx] = useState(0);
-    const [isvisible , setIsVisible] = useState(true)
     const [slideState , setSlideState] = useState('entering');
     const intervalRef = useRef(null);
-    const timeoutRef = useRef(null);
-
     const getNextIdx = () => {
         setIdx(prev => (prev + 1) % textArray.length)
     }
 
     const updateState = () => {
         setSlideState('leaving');
-        if (timeoutRef.current) clearTimeout(timeoutRef.current);
         
-        timeoutRef.current = setTimeout(()=> {
-            setIsVisible(false);
+        setTimeout(()=> {
             getNextIdx()
 
             setTimeout(() => {
-                setIsVisible(true);
                 setSlideState('entering');
 
-                timeoutRef.current = setTimeout(() => {
+                setTimeout(() => {
                     setSlideState('active');
                 }, 500);
 
@@ -47,10 +41,7 @@ const Test = () => {
 
     return (
         <div className="container">
-            <div className={`product ${slideState}`} style={{
-                display: isvisible ? 'flex' : 'none',
-                opacity: isvisible ? 1 : 0
-            }}>
+            <div className={`product ${slideState}`}>
                 <span>{textArray[idx]}</span>
             </div>
         </div>

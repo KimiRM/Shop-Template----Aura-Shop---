@@ -1,0 +1,18 @@
+.Title-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 800px;
+    padding: 20px;
+    border: 1px solid white;
+    border-bottom: none;
+    border-radius: 20px 20px 0px 0px;
+}
+
+.Title-container{
+    font-family: 'lexend zetta';
+    font-size: 18px;
+    letter-spacing: 5px;
+    color: rgb(133, 133, 133);
+}

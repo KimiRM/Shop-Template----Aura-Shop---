@@ -4,7 +4,7 @@ import AboutUs from './About us/aboutUs.js';
 import {BrowserRouter,Route,Routes,Navigate} from 'react-router-dom'
 import './App.css';
 import Home from './Home/Home.js';
-import Test from './test/test.js';
+import Test2 from './test/test2.js';
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
           <Route exact path='/Home' element={<Home />}/>
           <Route exact path='/about' element={<AboutUs />}/>
           <Route exact path='/contact' element={<Contact />}/>
-          <Route exact path='/test' element={<Test />} />
+          <Route exact path='/test' element={<Test2 />} />
 
         </Routes>
         </Layout>
