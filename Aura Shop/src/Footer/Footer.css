@@ -2,9 +2,11 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
+    height: 50px;
     justify-content: center;
-    background: rgba(255,255,255,1);
+    background: transparent;
+    border-top: 1px solid white;
 }
 .Footer-contact{
     display: flex;
@@ -22,8 +24,9 @@
 }
 
 .Footer a{
-    font-weight: 700;
-    color: black;
+    font-family: 'baumans';
+    letter-spacing: 2px;
+    color: white;
     text-decoration: none;
 }
 
@@ -34,26 +37,44 @@
 
 .Footer-heart{
     color: red;
+    display: inline-block;
+    animation: heartbeat 1s infinite;
+}
+@keyframes heartbeat {
+    0%{
+        transform: scale(1);
+    }
+    60%{
+        transform: scale(1.2);
+    }
+    80%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.2);
+    }
 }
 
 .Footer span {
     font-family: 'Solway';
     font-size: 16px;
+    color: white;
 }
 
 .Footer-contact-item:hover .Footer-icon {
-    color: white;
+    scale: 1.2;
+    color: rgb(255, 149, 0);
     background-color: black;
     transition: 0.3s ease;
 }
 
 .Footer-contact-item:hover .Footer-contact-span {
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid rgb(251, 200, 59);
+    color: rgb(251, 200, 59);
     padding-bottom: 10px;
     transition: 0.3s ease;
 }
-
-.Footer-heart:hover , .Footer-coffee:hover{
+.Footer-coffee:hover{
     text-shadow: 0px 12px 3px rgb(117, 116, 116);
     transition: 0.3s ease;
 }

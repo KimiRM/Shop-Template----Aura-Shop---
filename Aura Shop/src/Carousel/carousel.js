@@ -31,8 +31,11 @@ const Carousel = ({categoryName}) => {
                     animationPlayState: 'running'
                 }}> 
                 <img className="Carousel-ProductImg" alt="ProductImg" src={imageSrc}></img>
-                <span className="Carsoul-ProductName">{name}</span>
-                <Button className='Carousle-View' children={'View'}></Button>
+                <div className="Carousel-Info">
+                    <span className="Carsoul-ProductName">{name}</span>
+                    <Button className='Carousle-View' children={'View'}></Button>
+                </div>
+
             </div>
         )
     }

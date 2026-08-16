@@ -5,6 +5,7 @@ import './Footer.css'
 const Footer = () => {
     return (
         <div className="Footer">
+            <span>Created with a lot of <span className="Footer-heart" style={{color: "red"}}>❤</span>  and  <span className="Footer-coffee">☕ </span> by   <a href="thisiskimia.ir">KimiRM</a></span>
             <div className="Footer-contact">
                 <div className="Footer-contact-item">
                     <Button className={'Footer-icon'} children={<i class="fa-brands fa-telegram"></i>} title="Telegram"></Button>
@@ -19,7 +20,7 @@ const Footer = () => {
                    <span className="Footer-contact-span">github.com/KimiRM/My-Portofolio</span>
                 </div>
             </div>
-            <span>Created with a lot of <span className="Footer-heart">❤</span>  and  <span className="Footer-coffee">☕ </span> by   <a href="thisiskimia.ir">KimiRM</a></span>
+            
         </div>
     );
 }

@@ -7,22 +7,22 @@
     overflow: hidden;
     width: 100%;
     position: relative;
-    height: 150px;
+    height: 200px;
 }
 
 .Carsoul-ProductContainer{
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    padding: 10px;
-    gap: 5px;
+    gap: 10px;
     align-items: center;
     background-color: white;
+    border: 1px solid black;
     border-radius: 20px;
     position: absolute;
     opacity: 0;
     width: 200px;
-    overflow: hidden;
+    height: 160px;
 }
 
 .type1 .Carsoul-ProductContainer{
@@ -39,9 +39,23 @@
     transition: 0.3s linear;
 }
 
+.Carousel-Info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    position: absolute;
+    bottom: 0;
+    width: 180px;
+}
+
 .Carsoul-ProductName{
     font-family: 'baumans';
     font-size: 15px;
+    color: white;
 }
 
 .Carousel-ProductImg{

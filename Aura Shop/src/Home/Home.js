@@ -4,6 +4,7 @@ import Sales from "../sales/sales";
 import './Home.css'
 import Categories from "../category/category";
 import Title from "../Title/title";
+import WhyAura from "../whyAura/whyAura";
 
 const Home = () => {
     return (
@@ -16,6 +17,11 @@ const Home = () => {
             <div className="Home-component">
                 <Title Title={'Product Categories'}></Title>
                 <Categories />
+            </div>
+
+            <div className="Home-component">
+                <Title Title={'Why Aura'}></Title>
+                <WhyAura></WhyAura>
             </div>
             
         </div>
